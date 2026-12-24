@@ -1,0 +1,4 @@
+sarvamai
+streamlit
+pillow
+python-dotenv
